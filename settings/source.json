@@ -1,0 +1,27 @@
+{
+  "version": 1,
+  "targets": [
+    {
+      "id": "mirrors-edge",
+      "name": "Mirror's Edge",
+      "relativeRoot": null,
+      "appId": 17410,
+      "expectedExtensions": [
+        ".upk",
+        ".umap",
+        ".me1",
+        ".u"
+      ],
+      "bulkExtensions": [
+        ".tfc"
+      ],
+      "expectedRevisions": [
+        {
+          "version": 536,
+          "licensee": 43,
+          "byteOrder": "LE"
+        }
+      ]
+    }
+  ]
+}

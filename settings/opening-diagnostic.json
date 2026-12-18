@@ -1,0 +1,14 @@
+{
+  "id": "fio-do-espelho",
+  "appId": 17410,
+  "version": 536,
+  "licensee": 43,
+  "candidatePatterns": [
+    "^TdGame/CookedPC/Maps/SP00/.*\\.me1$",
+    "^TdGame/CookedPC/Maps/SP01/.*\\.me1$",
+    "^TdGame/CookedPC/Packages/TDTrainingArea\\.upk$"
+  ],
+  "eventClassPattern": "^(Sequence|SeqEvent_|SeqAct_|SeqCond_|SeqVar_|TdSeq|TdTutorial|TdTraining)",
+  "trainingNamePattern": "tutorial|training",
+  "note": "Name-based opening/training candidates only. SP00/SP01 are not a confirmed ten-minute route. Time-trial tutorial maps remain candidates, not confirmed campaign dependencies."
+}
